@@ -8,6 +8,7 @@
 
 CUADv1 dataset is in json format and its structure is as follow:
 
+```text
 CUADv1.json [dict]
 │
 ├── version [key : str]
@@ -37,7 +38,7 @@ CUADv1.json [dict]
                 │        └── is_impossible [key: bool]
                 │
                 └── context [key: str]
-
+```
 
 
 ### 1-2. Dataset Statistics
